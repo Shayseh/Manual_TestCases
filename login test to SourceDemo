@@ -1,0 +1,19 @@
+Successful login with standard_user credentials
+
+Created by Shayse a day agoPriority: High
+Suite: NA
+Description:
+Verify that a user can successfully log in using valid standard_user credentials.
+
+
+
+Steps
+Expected Result
+1.Navigate to https://www.saucedemo.com/
+Login page is displayed with Username and Password fields
+2.Enter 'standard_user' in the Username field
+Username is entered in the field
+3.Enter 'secret_sauce' in the Password field
+Password is entered and masked
+4.Click the Login button
+User is successfully logged in and redirected to the products/inventory page
